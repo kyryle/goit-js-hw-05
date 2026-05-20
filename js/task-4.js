@@ -1,5 +1,5 @@
 let result = 0
-const getTotalBalanceByGender = ((users, gender) => users.filter(user => user.gender === gender).map(result += user.balance))
+const getTotalBalanceByGender = ((users, gender) => users.filter(user => user.gender === gender))
 
 
 const clients = [
