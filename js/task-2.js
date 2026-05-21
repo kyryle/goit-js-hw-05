@@ -1,4 +1,4 @@
-const getUsersWithFriend = ((users, friendname) => users.filter(user => user.friends === friendname))
+const getUsersWithFriend = ((users, friendname) => users.filter(user => user.friends.includes(friendname)))
 
 
 const allUsers = [
